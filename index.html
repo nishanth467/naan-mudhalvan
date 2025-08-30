@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nishanth.S — Python Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Nishanth.S — Python Developer. Projects, skills, contact and resume." />
+  <meta name="author" content="Nishanth.S" />
+  <style>
+    :root{
+      --bg:#0b1220; --card:#0f1724; --muted:#9aa4b2; --accent:#60a5fa; --glass: rgba(255,255,255,0.03);
+      --radius:14px; --maxw:1100px; --fw-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:var(--fw-sans); background: linear-gradient(180deg,#020617 0%, #081028 60%); color:#e6eef8; -webkit-font-smoothing:antialiased;
+      padding:32px; display:flex; align-items:center; justify-content:center;
+    }
+    .wrap{width:100%; max-width:var(--maxw)}
+
+    header{
+      display:flex; gap:20px; align-items:center; justify-content:space-between; margin-bottom:22px;
+    }
+    .brand{
+      display:flex; gap:16px; align-items:center;
+    }
+    .logo{
+      width:64px; height:64px; border-radius:12px; background:linear-gradient(135deg,#0ea5e9,#7c3aed); display:grid; place-items:center; font-weight:800; font-size:20px; color:white; box-shadow:0 8px 30px rgba(4,6,17,.6);
+    }
+    h1{margin:0;font-size:20px}
+    .meta{color:var(--muted); font-size:13px}
+
+    nav{display:flex; gap:10px; align-items:center}
+    .nav a{color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:10px}
+    .nav a:hover{background:rgba(255,255,255,0.02); color:#fff}
+
+    main{display:grid; grid-template-columns: 360px 1fr; gap:28px}
+
+    /* Sidebar */
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius:var(--radius); padding:20px; box-shadow:0 8px 30px rgba(2,6,23,.6);}
+    .profile{display:grid; gap:12px; align-items:center}
+    .avatar{width:120px; height:120px; border-radius:18px; display:grid; place-items:center; background:linear-gradient(135deg,#0ea5e9,#7c3aed); color:white; font-weight:800; font-size:34px}
+    .info h2{margin:0;font-size:20px}
+    .info p{margin:0;color:var(--muted);font-size:14px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--muted);font-size:13px;margin:6px 6px 0 0;border:1px solid rgba(255,255,255,0.03)}
+
+    .section-title{font-weight:700;margin-bottom:8px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+
+    /* Content */
+    .content{display:grid; gap:20px}
+    .hero{background:linear-gradient(180deg,#071127 0%, rgba(7,17,39,0.6) 100%); padding:22px; border-radius:12px}
+    .hero h3{margin:0;font-size:18px}
+    .quick{display:flex; gap:16px; margin-top:12px; flex-wrap:wrap}
+    .pill{background:rgba(255,255,255,0.02); padding:8px 12px; border-radius:999px; font-weight:600}
+
+    .projects{display:grid; gap:14px}
+    .project{background:var(--card); padding:14px; border-radius:12px; display:grid; grid-template-columns:1fr 220px; gap:12px; align-items:center}
+    .project h4{margin:0}
+    .project .meta{font-size:13px}
+    .project .screenshot{height:120px; border-radius:10px; background:linear-gradient(180deg,#061024,#0b2440); display:grid; place-items:center; color:var(--muted); font-size:13px}
+
+    .proj-list{display:grid; gap:10px}
+
+    footer{margin-top:18px; color:var(--muted); font-size:13px}
+
+    /* Responsive */
+    @media (max-width:900px){main{grid-template-columns:1fr;}.project{grid-template-columns:1fr}}
+
+    /* small helpers */
+    pre.code{background:#041226;padding:12px;border-radius:10px;color:#cfe8ff;overflow:auto}
+    .cta{display:inline-block;padding:10px 16px;background:linear-gradient(90deg,#60a5fa,#7c3aed); color:#001; border-radius:10px; font-weight:700; text-decoration:none}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">NS</div>
+        <div>
+          <h1>Nishanth.S — Python Developer</h1>
+          <div class="meta">B.Sc CS — KPR College of Arts Science and Research • Open to Python Developer roles</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#resume" class="cta">Download Resume</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Sidebar -->
+      <aside class="card">
+        <div class="profile">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar">NS</div>
+            <div class="info">
+              <h2>Nishanth.S</h2>
+              <p class="meta">Python Developer • B.Sc Computer Science</p>
+            </div>
+          </div>
+
+          <p class="muted">Motivated Python developer with strong foundations in scripting, data manipulation, and building useful tools that solve real-world problems. Comfortable with backend development, automation and data analysis.</p>
+
+          <div>
+            <div class="section-title">Contact</div>
+            <div class="muted">Email: <a href="mailto:nishanth@example.com" style="color:#cfe8ff;text-decoration:none">nishanth@example.com</a></div>
+            <div class="muted">Location: India</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="section-title">Education</div>
+            <div class="muted">B.Sc Computer Science — KPR College of Arts Science and Research</div>
+            <div class="muted">Graduation Year: 2024</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="section-title">Role</div>
+            <div class="badge">Python Developer</div>
+            <div class="badge">Automation</div>
+            <div class="badge">Data Analysis</div>
+            <div class="badge">Web (Flask)</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="section-title">Quick Stats</div>
+            <div class="muted">6+ project examples • 3+ tools & frameworks • GitHub active</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Content -->
+      <section class="content">
+        <div class="hero card" id="about">
+          <h3>Professional Summary</h3>
+          <p class="muted">I build maintainable and tested Python solutions — from automation scripts to full-stack web services and data pipelines. I focus on readable code, good tests, and delivering value quickly.</p>
+
+          <div class="quick" style="margin-top:12px">
+            <div class="pill">Preferred: Python 3.10+</div>
+            <div class="pill">Open to remote/onsite</div>
+            <div class="pill">Available: Immediately</div>
+          </div>
+
+          <div style="margin-top:14px">
+            <div class="section-title">Primary Project (sample)</div>
+            <div class="muted">Smart Expense Tracker — a Python application demonstrating data handling, visualization and a lightweight web UI.</div>
+            <div style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap">
+              <a class="cta" href="#projects">View Project</a>
+              <a class="cta" href="#contact" style="background:linear-gradient(90deg,#34d399,#60a5fa);">Contact</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="projects">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <h3 style="margin:0">Projects</h3>
+            <div class="muted">Selected work — source code and screenshots included</div>
+          </div>
+
+          <div class="proj-list">
+            <!-- Project 1 -->
+            <article class="project">
+              <div>
+                <h4>Smart Expense Tracker</h4>
+                <div class="meta">Problem Statement: Individuals need an easy way to record and analyze expenses to budget better.</div>
+                <p class="muted" style="margin-top:8px">Project Overview: A Python + Flask application that stores transactions in SQLite, presents a dashboard with charts (matplotlib), and exports reports as CSV/PDF.</p>
+
+                <div style="margin-top:8px">
+                  <strong>End Users:</strong> Individuals, students, small business owners<br>
+                  <strong>Tools & Technologies:</strong> Python, Flask, pandas, matplotlib, sqlite3, HTML/CSS
+                </div>
+
+                <div style="margin-top:10px">
+                  <div class="section-title">Features</div>
+                  <ul class="muted">
+                    <li>Add/Edit/Delete transactions</li>
+                    <li>Category-based reports and monthly trends</li>
+                    <li>Export CSV / PDF</li>
+                    <li>Simple authentication (username/password)</li>
+                  </ul>
+                </div>
+
+                <div style="margin-top:10px">
+                  <div class="section-title">Results</div>
+                  <div class="muted">Delivered a working prototype with unit tests for data processing and a responsive dashboard. Sample dataset analysis showed a 15% reduction in discretionary spending recommendations.</div>
+                </div>
+              </div>
+
+              <div class="screenshot">Screenshot Placeholder</div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project">
+              <div>
+                <h4>Automation Toolkit (Batch Processors)</h4>
+                <div class="meta">Problem Statement: Repetitive file operations slow down workflows.</div>
+                <p class="muted" style="margin-top:8px">Overview: A set of Python CLI tools to batch-rename files, convert file formats, and run scheduled data cleanups using cron/Task Scheduler.</p>
+                <div style="margin-top:8px"><strong>Tools:</strong> argparse, pathlib, schedule, logging</div>
+                <div style="margin-top:8px"><strong>Results:</strong> Reduced manual processing time by ~40% for sample workloads.</div>
+              </div>
+              <div class="screenshot">CLI Preview</div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project">
+              <div>
+                <h4>Data Analysis: College Admission Insights</h4>
+                <div class="meta">Problem Statement: Understand factors affecting admission rates.</div>
+                <p class="muted" style="margin-top:8px">Overview: Data cleaning and EDA using pandas; produced visualizations and short report highlighting correlation between project scores and admission probability.</p>
+                <div style="margin-top:8px"><strong>Tools:</strong> pandas, matplotlib, seaborn, Jupyter Notebook</div>
+              </div>
+              <div class="screenshot">Chart Placeholder</div>
+            </article>
+          </div>
+        </div>
+
+        <div id="skills" class="card">
+          <h3 style="margin-top:0">Skills & Tools</h3>
+          <div class="skills">
+            <div class="badge">Python</div>
+            <div class="badge">pandas</div>
+            <div class="badge">Flask</div>
+            <div class="badge">SQLite</div>
+            <div class="badge">matplotlib</div>
+            <div class="badge">Git & GitHub</div>
+            <div class="badge">Unit Testing (pytest)</div>
+            <div class="badge">Docker (basic)</div>
+            <div class="badge">Linux CLI</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="section-title">Portfolio Design & Layout</div>
+            <div class="muted">This portfolio uses a single-page layout divided into: About, Projects, Skills, and Contact. Each project contains: Problem statement, overview, users, tools, features, results and screenshots.</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <div class="section-title">Code Sample</div>
+            <pre class="code"># Example: read CSV and summarize by category
+import pandas as pd
+
+df = pd.read_csv('expenses.csv')
+summary = df.groupby('category')['amount'].sum().sort_values(ascending=False)
+print(summary.head())
+            </pre>
+          </div>
+        </div>
+
+        <div id="contact" class="card">
+          <h3 style="margin-top:0">Contact</h3>
+          <p class="muted">Interested in hiring or collaborating? Reach out!</p>
+          <p class="muted"><strong>Email:</strong> <a href="mailto:nishanth@example.com" style="color:#cfe8ff">nishanth@example.com</a></p>
+
+          <div style="margin-top:10px">
+            <div class="section-title">Availability & Roles</div>
+            <div class="muted">Seeking roles: Python Developer, Automation Engineer, Data Engineer (entry-level / junior)</div>
+          </div>
+
+          <div style="margin-top:10px">
+            <div class="section-title">Resume</div>
+            <p class="muted">[Replace the file named <code>resume.pdf</code> next to this index.html to enable download]</p>
+            <a id="resume" href="resume.pdf" download class="cta">Download Resume (PDF)</a>
+          </div>
+        </div>
+
+        <footer>
+          Built with ❤️ • Nishanth.S • B.Sc CS — KPR College of Arts Science and Research
+        </footer>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
